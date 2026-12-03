@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fbf5f0">
+  <title>18 días para celebrar tus dieciocho ♡</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+    :root{--cream:#fbf5f0;--paper:#fffdfa;--rose:#e9c5c0;--rose-dark:#bc7776;--terracotta:#b96857;--ink:#473a38;--muted:#8d7b76;--line:#efdfd8;--shadow:0 18px 55px #79544a16}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 8% 0%,#f6e8e1 0,transparent 35%),var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;min-height:100vh}button,input,textarea{font:inherit}button{cursor:pointer}.page{width:min(1120px,100% - 32px);margin:auto;padding:46px 0 60px}.hero{text-align:center;margin:0 auto 35px;max-width:700px}.eyebrow{text-transform:uppercase;letter-spacing:.2em;color:var(--terracotta);font-size:.72rem;font-weight:700}.hero h1{font:600 clamp(2.4rem,7vw,4.2rem)/1.1 'Playfair Display',serif;margin:13px 0 14px}.hero p{color:var(--muted);font-size:1rem;line-height:1.7;margin:0 auto;max-width:520px}.hero .heart{color:var(--terracotta)}.progress-wrap{display:flex;align-items:center;gap:12px;max-width:380px;margin:24px auto 0;color:var(--muted);font-size:.78rem}.progress{height:7px;flex:1;background:#eddfd9;border-radius:8px;overflow:hidden}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,#d8958e,#b96857);border-radius:8px;transition:width .5s}.today-note{text-align:center;margin:0 0 22px;color:var(--muted);font-size:.85rem}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.day-card{position:relative;min-height:132px;border:1px solid var(--line);border-radius:19px;background:var(--paper);padding:17px 15px;text-align:left;color:var(--ink);box-shadow:0 5px 18px #79544a08;transition:transform .2s,box-shadow .2s,border-color .2s;overflow:hidden}.day-card:not(:disabled):hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#dfb2a9}.day-card:focus-visible,.close:focus-visible,.action:focus-visible{outline:3px solid #be777677;outline-offset:3px}.day-card:disabled,.day-card.locked{cursor:not-allowed;background:#f8f1ed;color:#9c8d87}.day-card .top{display:flex;justify-content:space-between;align-items:center}.number{font:600 1.85rem 'Playfair Display',serif;color:var(--terracotta)}.lock{font-size:1.05rem;animation:softlock 2.8s ease-in-out infinite}.day-title{display:block;font-weight:700;font-size:.9rem;margin:12px 0 6px}.day-date{font-size:.72rem;color:var(--muted)}.day-card:disabled .day-title{color:#887773}.open-mark{font-size:.7rem;color:#a16d61}.day-card[data-type="foto"]:after{content:'✿';position:absolute;right:16px;bottom:7px;color:#f1d7cf;font-size:2rem}.footer{text-align:center;margin:28px 0 0;color:#a38f89;font-size:.76rem}
+    @keyframes softlock{50%{transform:rotate(-7deg) scale(1.08)}}
+    .overlay{position:fixed;inset:0;background:#342724a6;display:none;align-items:center;justify-content:center;padding:16px;z-index:10;backdrop-filter:blur(4px)}.overlay.show{display:flex}.modal{position:relative;background:var(--paper);border-radius:24px;width:min(620px,100%);max-height:min(88vh,850px);overflow:auto;padding:30px 24px 28px;box-shadow:0 24px 80px #2e171743;animation:pop .24s ease}.close{position:absolute;right:16px;top:14px;border:0;border-radius:50%;width:38px;height:38px;background:#f8eeea;color:var(--ink);font-size:1.35rem}.modal-kicker{color:var(--terracotta);font-size:.72rem;text-transform:uppercase;letter-spacing:.16em;font-weight:700}.modal h2{font:600 clamp(1.8rem,6vw,2.5rem)/1.15 'Playfair Display',serif;margin:10px 42px 18px 0}.modal-body{line-height:1.75;color:#665551}.modal-body p{margin:.55em 0 1em}.photo{width:100%;max-height:370px;object-fit:cover;border-radius:16px;background:#f1e3de}.caption{font-size:.8rem;color:var(--muted);margin-top:8px}.media-player{display:block;width:100%;max-height:360px;margin:15px 0;border-radius:14px;background:#251e1d}.media-player audio{width:100%}.action{border:0;border-radius:999px;padding:12px 18px;color:white;background:var(--terracotta);font-weight:700;transition:transform .18s,background .18s}.action:hover{background:#a85d4e;transform:translateY(-1px)}.action.secondary{background:#f2e3de;color:#815b54}.small-note{font-size:.78rem;color:var(--muted)}.ticket{position:relative;border:2px dashed #d59588;background:#fff7f3;padding:22px;border-radius:16px;text-align:center}.ticket:before,.ticket:after{content:'';position:absolute;top:50%;width:20px;height:20px;background:var(--paper);border-radius:50%}.ticket:before{left:-11px}.ticket:after{right:-11px}.ticket h3{font:600 1.7rem 'Playfair Display',serif;margin:0 0 8px;color:var(--terracotta)}.redeemed{color:#56806c;font-weight:700}.quiz-q{margin:18px 0;padding:15px;background:#fcf4f0;border-radius:14px}.quiz-q h3{font-size:.96rem;margin:0 0 10px}.quiz-q label{display:flex;gap:9px;align-items:flex-start;padding:6px 0;font-size:.9rem;cursor:pointer}.quiz-result{font-weight:700;color:var(--terracotta);min-height:1.5em}.scratch-wrap{position:relative;width:100%;height:190px;border-radius:16px;overflow:hidden;background:#f5e1da;margin:18px 0}.scratch-message{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;font:600 1.45rem 'Playfair Display',serif;color:#8b5149}.scratch-wrap canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}.wheel-box{display:grid;justify-items:center;gap:15px}.wheel{width:min(280px,75vw);aspect-ratio:1;border-radius:50%;border:8px solid #fff;box-shadow:0 4px 20px #69443a21;position:relative;transition:transform 4s cubic-bezier(.12,.75,.18,1);background:conic-gradient(#e8c0b8 0 60deg,#f4dfd4 60deg 120deg,#d99587 120deg 180deg,#f8e9df 180deg 240deg,#c78379 240deg 300deg,#f2d4cb 300deg 360deg)}.wheel:after{content:'♥';position:absolute;inset:42%;display:grid;place-items:center;border-radius:50%;background:#fffdfa;color:var(--terracotta);font-size:1.3rem;box-shadow:0 1px 6px #0002}.pointer{width:0;height:0;border-left:12px solid transparent;border-right:12px solid transparent;border-top:22px solid var(--terracotta);margin-bottom:-23px;z-index:1}.wheel-result{font-weight:700;color:var(--terracotta);text-align:center;min-height:1.5em}.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:18px 0}.time-unit{background:#fbefea;padding:14px 5px;text-align:center;border-radius:13px}.time-unit strong{display:block;font:600 1.45rem 'Playfair Display',serif;color:var(--terracotta)}.time-unit span{font-size:.65rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}.form-field{display:grid;gap:7px;margin:14px 0}.form-field label{font-weight:700;font-size:.86rem}.form-field input,.form-field textarea{width:100%;border:1px solid var(--line);border-radius:11px;padding:11px;background:white;color:var(--ink)}.form-field textarea{min-height:80px;resize:vertical}.toast{position:fixed;z-index:20;bottom:20px;left:50%;transform:translateX(-50%);background:#473a38;color:white;border-radius:99px;padding:11px 17px;font-size:.86rem;opacity:0;pointer-events:none;transition:opacity .2s}.toast.show{opacity:1}
+    /* Sub-tabs para día 30 y día 12 */
+    .sub-tabs{display:flex;gap:8px;margin:18px 0 14px;border-bottom:1px solid var(--line);padding-bottom:4px;flex-wrap:wrap}.sub-tab{background:none;border:0;padding:8px 14px;font-weight:600;font-size:.82rem;color:var(--muted);border-radius:999px;transition:all .18s}.sub-tab:hover{background:#f8eeea;color:var(--ink)}.sub-tab.active{background:var(--terracotta);color:white}.sub-tab-panel{display:none}.sub-tab-panel.active{display:block;animation:fadeIn .25s ease}@keyframes fadeIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+    .media-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin-top:12px}.media-item{position:relative;border-radius:12px;overflow:hidden;background:#f8eeea;aspect-ratio:1}.media-item img,.media-item video{width:100%;height:100%;object-fit:cover}.media-item .remove-btn{position:absolute;top:6px;right:6px;width:28px;height:28px;border-radius:50%;background:rgba(71,58,56,.9);color:white;border:0;font-size:1rem;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .2s}.media-item:hover .remove-btn{opacity:1}.upload-zone{border:2px dashed var(--rose);border-radius:14px;padding:24px;text-align:center;background:#fffaf8;color:var(--muted);transition:all .2s}.upload-zone:hover,.upload-zone.dragover{border-color:var(--terracotta);background:#fff5f0;color:var(--ink)}.upload-zone input{display:none}.upload-btn{display:inline-flex;align-items:center;gap:8px;margin-top:12px;padding:10px 18px;border-radius:999px;background:var(--terracotta);color:white;border:0;font-weight:600}.message-list{display:flex;flex-direction:column;gap:10px}.message-card{background:#fffdfa;border:1px solid var(--line);border-radius:14px;padding:14px}.message-card .msg-header{display:flex;gap:10px;align-items:center;margin-bottom:8px}.message-card .msg-avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#e9c5c0,#b96857);display:flex;align-items:center;justify-content:center;color:white;font-weight:600;font-size:.8rem}.message-card .msg-meta{flex:1}.message-card .msg-name{font-weight:600;font-size:.88rem}.message-card .msg-time{font-size:.7rem;color:var(--muted)}.message-card .msg-text{font-size:.9rem;line-height:1.6;color:#5a4d4a}.message-form{display:flex;flex-direction:column;gap:10px;margin-top:14px}.message-form textarea{width:100%;min-height:70px;border:1px solid var(--line);border-radius:11px;padding:11px;resize:vertical;font:inherit}.message-form .msg-actions{display:flex;gap:8px;justify-content:flex-end}
+    /* Lightbox para día 10 */
+    .lightbox{position:fixed;inset:0;background:#1a1412ee;display:none;align-items:center;justify-content:center;padding:20px;z-index:100;backdrop-filter:blur(4px)}.lightbox.show{display:flex}.lightbox-content{position:relative;max-width:90vw;max-height:90vh}.lightbox-content img,.lightbox-content video{max-width:100%;max-height:85vh;border-radius:8px;box-shadow:0 20px 60px #0008}.lightbox-close{position:absolute;top:-50px;right:0;width:44px;height:44px;border-radius:50%;background:var(--paper);border:0;font-size:1.5rem;color:var(--ink);cursor:pointer;box-shadow:0 4px 12px #0004}.lightbox-close:hover{background:#f8eeea}.lightbox-caption{position:absolute;bottom:-40px;left:0;right:0;text-align:center;color:#fff;color:var(--paper);font-size:.9rem;padding:0 10px}.lightbox-nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:var(--paper);border:0;font-size:1.5rem;color:var(--ink);cursor:pointer;box-shadow:0 4px 12px #0004;opacity:0.9}.lightbox-nav:hover{opacity:1;background:#f8eeea}.lightbox-prev{left:-60px}.lightbox-next{right:-60px}@media(max-width:600px){.lightbox-nav{width:36px;height:36px;font-size:1.2rem}.lightbox-prev{left:-50px}.lightbox-next{right:-50px}.lightbox-close{top:-44px;right:-4px}}
+    /* Dedicatoria inline */
+    .media-dedication{font-size:.8rem;color:var(--muted);margin-top:6px;padding:6px 8px;background:#fffaf8;border-radius:8px;min-height:1.4em;line-height:1.4}.media-dedication.editable{background:#fff0eb;outline:1px dashed var(--rose);cursor:text}
+    .media-type-badge{position:absolute;bottom:6px;left:6px;padding:2px 8px;border-radius:999px;font-size:.6rem;font-weight:700;text-transform:uppercase;background:rgba(71,58,56,.85);color:#fff}.media-type-badge.video{background:rgba(185,104,87,.9)}.media-type-badge.otro{background:rgba(141,123,118,.9)}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+    @keyframes pop{from{transform:translateY(8px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+    @media(min-width:600px){.page{padding-top:65px}.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.day-card{min-height:158px;padding:19px}.day-title{font-size:.98rem}.modal{padding:38px 38px 32px}}
+    @media(min-width:900px){.grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:17px}.day-card{min-height:157px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="eyebrow">Un regalo, día a día</div>
+      <h1>18 días para<br> tus dieciocho <span class="heart">♡</span></h1>
+      <p>Una pequeña sorpresa para cada día de este mes. Abre una ventanita y guardemos otro recuerdo bonito.</p>
+      <div class="progress-wrap"><span id="progressText">0 de 18 abiertos</span><div class="progress"><span id="progressBar"></span></div></div>
+    </header>
+    <p class="today-note" id="todayNote" aria-live="polite">Consultando la fecha…</p>
+    <section class="grid" id="calendar" aria-label="Calendario de cumpleaños"></section>
+    <p class="footer">Hecho con muchísimo amor <span aria-hidden="true">♡</span></p>
+  </main>
+  <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <article class="modal"><button class="close" id="closeModal" aria-label="Cerrar"></button><div class="modal-kicker" id="modalKicker"></div><h2 id="modalTitle"></h2><div class="modal-body" id="modalBody"></div></article>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script>
+
+    const diasCalendario = [
+      { dia:1, fecha:'2026-10-06', titulo:'Day one', tipo:'foto', imagen:'img/XD.jpg', descripcion:'Para iniciar este camino te quiero recordar que eres una persona muy valiosa he importante a quien le dedico algo que jamás se me habria ocurrido dedicarle a alguien; mis sueños contigo, donde podemos estar juntos sin ningún temor, donde eres feliz sin importar lo que sucede y estoy yo para acompañarte. Recuerda que haré lo posible para cumplirlo. De esta manera, hoy inicia un camino de un mes antes del cumpleaños de la persona mas maravillosa que he conocido y espero que cada día que pase lo sientas especial. Te amo ♡'},
+      { dia:2, fecha:'2026-10-07', titulo:'La canción del día', tipo:'media', medio:'audio', src:'audio/cancion-especial.mp3', dedicatoria:'Cada vez que escucho esta canción me acuerdo de ti. Cierra los ojos e imagina que estoy cantándotela de una manera fatal pero con todo el amor del mundo. Espero que te guste.' },
+      { dia:3, fecha:'2026-10-08', titulo:'Vale por una noche de películas', tipo:'vale', detalle:'Tú eliges la película, yo resuelvo la comida y no me quejo de los avances. Válido cuando quieras.' },
+      { dia:4, fecha:'2026-10-09', titulo:'10 razones por las que me gustas', tipo:'carta', fechaTexto:'Un día cualquiera, pensando en ti', parrafos:['Tu forma de reír ilumina cualquier lugar.','La manera en que escuchas de verdad.','Tu valentía, incluso cuando dudas.','Cómo haces que "lo cotidiano" se sienta especial.','Tu forma de ser y ternura con las personas que quieres.','Tu sentido del humor (especialmente cuando me cuentas tu día).','La dedicación que pones en lo que te importa.','La calma que siento cuando estoy contigo.','Tu curiosidad.','Y, sobre todo, que eres tú. Podría seguir, pero nunca terminaria, así que prefiero darte mis razones todos los días.'] },
+      { dia:5, fecha:'2026-10-10', titulo:'Un momento gracioso', tipo:'foto', imagen:'img/momento-gracioso.jpg', descripcion:'Todavía me río cuando recuerdo esto.' },
+      { dia:6, fecha:'2026-10-11', titulo:'Vale por un masaje', tipo:'vale', detalle:'Un masaje relajante de duración ilimitada (o hasta que se me cansen las manos).' },
+      { dia:7, fecha:'2026-10-12', titulo:'Vale por un antojo', tipo:'vale', detalle:'El día de hoy el antojo manda. Elige lo que quieras: dulce, salado, un lugar al que quieras ir, algo que hacer, etc.... Tu elige y yo invito' },
+      { dia:8, fecha:'2026-10-13', titulo:'Raspa y gana', tipo:'raspa', oculto:'¡Premio! Un abrazo largo y un beso de los que curan cualquier día ♡' },
+      { dia:9, fecha:'2026-10-14', titulo:'Una nota de voz', tipo:'media', medio:'audio', src:'audio/nota-de-voz.mp3', dedicatoria:'Grabo esto para que puedas escuchar mi voz cuando quieras un poquito de compañía.' },
+      { dia:10, fecha:'2026-10-15', titulo:'Sopa de recuerdos',  tipo:'carta', fechaTexto:'Momentos inolvidables', parrafos:['No hay nada mejor que recordar los momentos que viviste con la gente a la que quieres. El día de hoy'] },
+      { dia:11, fecha:'2026-10-16', titulo:'Ruleta de decisiones', tipo:'ruleta', opciones:['Noche de película','Cocinar algo juntos','Paseo sin rumbo','Elegir postre','Hacer algo que me pidas sin discutir','Un día de arrunchis'] },
+      { dia:12, fecha:'2026-10-17', titulo:'Vale por sorpresa', tipo:'vale', detalle:'Una sorpresa planeada por mí. Solo dime cuando y deja el resto en mis manos.' },
+      { dia:13, fecha:'2026-10-18', titulo:'Video-saludo', tipo:'media', medio:'video', src:'video/saludo.mp4', dedicatoria:'Un saludo en video para recordarte cuánto te quiero. Cambia video/saludo.mp4 por tu propio archivo.' },
+      { dia:14, fecha:'2026-10-19', titulo:'Lo que admiro de ti', tipo:'carta', fechaTexto:'Una lista que nunca termina', parrafos:['Admiro tu generosidad, tu fuerza y la manera tan tuya de mirar el mundo. Me inspiras a ser mejor, pero también me recuerdas que puedo descansar y ser yo.','Gracias por compartir tu luz conmigo. Ojalá hoy puedas verte con mis ojos y sentir todo el cariño que mereces.'] },
+      { dia:15, fecha:'2026-10-20', titulo:'Mousekeherramienta secreta', tipo:'media', medio:'audio', src:'audio/mensaje-secreto.mp3', dedicatoria:'Una vez me dijiste que te gusta escucharme hablando. Por eso el día de hoy te dejo unos audios hablando de cualquir tema que me haya parecido interesante. Espero te gusten y aprendas algo nuevo que nunca viene mal' },
+      { dia:16, fecha:'2026-10-21', titulo:'Tus planes a futuro', tipo:'planes', intro:'Quiero seguir llenando la vida de planes contigo. Escribe alguno de tus sueños; se guardará solo en este dispositivo.' },
+      { dia:17, fecha:'2026-10-22', titulo:'La previa: falta muy poquito', tipo:'contador', objetivo:'2026-12-23T00:00:00', dedicat1oria:'Mañana es tu día. No puedo esperar para celebrarte.' },
+      { dia:18, fecha:'2026-10-23', titulo:'El gran final: feliz cumpleaños', tipo:'carta', fechaTexto:'Hoy celebramos que existes ♡', parrafos:['Feliz cumpleaños, mi amor. Hoy el mundo es un poquito más bonito porque hace años llegaste a él.','Gracias por cada risa, cada abrazo, cada conversación y cada aventura. No hay regalo que alcance para todo lo que significas para mí, pero quería regalarte estos treinta días llenos de pedacitos de nuestro amor.','Deseo que este nuevo año te traiga tanta alegría como la que tú me das. Te elijo hoy, mañana y en todos los días que vienen. Feliz cumpleaños. Te amo.'] }
+    ];
+
+    const calendar = document.getElementById('calendar');
+    const overlay = document.getElementById('overlay');
+    const modalBody = document.getElementById('modalBody');
+    const $ = (selector, root=document) => root.querySelector(selector);
+    let fechaActual = new Date();
+    let fechaUsaApi = false;
+
+
+    async function obtenerFechaReal(){
+      const controlador = new AbortController();
+      const timeout = setTimeout(()=>controlador.abort(), 4500);
+      try{
+        const respuesta = await fetch('https://worldtimeapi.org/api/timezone/Etc/UTC', {signal:controlador.signal, cache:'no-store'});
+        if(!respuesta.ok) throw new Error('API de hora no disponible');
+        const datos = await respuesta.json();
+        const fecha = new Date(datos.utc_datetime || datos.datetime);
+        if(Number.isNaN(fecha.getTime())) throw new Error('Fecha inválida');
+        fechaActual = fecha; fechaUsaApi = true;
+      }catch(error){ fechaActual = new Date(); fechaUsaApi = false; }
+      finally{ clearTimeout(timeout); }
+      renderizarCalendario();
+    }
+    function fechaLocalISO(fecha){ return `${fecha.getFullYear()}-${String(fecha.getMonth()+1).padStart(2,'0')}-${String(fecha.getDate()).padStart(2,'0')}`; }
+    function fechaLegible(iso){return new Intl.DateTimeFormat('es',{day:'numeric',month:'long'}).format(new Date(`${iso}T12:00:00`));}
+    function renderizarCalendario(){
+      const hoy=fechaLocalISO(fechaActual); let abiertos=0;
+      calendar.innerHTML='';
+      diasCalendario.forEach(item=>{
+        const abierto=hoy>=item.fecha; if(abierto) abiertos++;
+        const boton=document.createElement('button'); boton.type='button'; boton.className='day-card'; boton.dataset.type=item.tipo;
+        boton.disabled=false; if(!abierto) boton.classList.add('locked'); boton.setAttribute('aria-label',abierto?`Día ${item.dia}: ${item.titulo}`:`Día ${item.dia}: bloqueado, se abre el ${fechaLegible(item.fecha)}`);
+        boton.innerHTML=`<span class="top"><span class="number">${String(item.dia).padStart(2,'0')}</span><span class="${abierto?'open-mark':'lock'}">${abierto?'♡':'🔒'}</span></span><span class="day-title">${escapar(item.titulo)}</span><span class="day-date">${abierto?'Abierto · ': 'Se abre el '}${fechaLegible(item.fecha)}</span>`;
+        if(abierto) boton.addEventListener('click',()=>abrirDia(item));
+        else boton.addEventListener('click',()=>toast(`Esta sorpresa se abre el ${fechaLegible(item.fecha)} ♡`));
+        calendar.appendChild(boton);
+      });
+      $('#progressText').textContent=`${abiertos} de 18 abiertos`;
+      $('#progressBar').style.width=`${abiertos/diasCalendario.length*100}%`;
+      $('#todayNote').textContent=`${fechaUsaApi?'Fecha verificada por internet':'Usando la fecha de este dispositivo'} · ${new Intl.DateTimeFormat('es',{weekday:'long',day:'numeric',month:'long'}).format(fechaActual)}`;
+    }
+    function escapar(valor=''){return String(valor).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+    function abrirDia(item){
+      $('#modalKicker').textContent=`Día ${String(item.dia).padStart(2,'0')} · ${fechaLegible(item.fecha)}`;
+      $('#modalTitle').textContent=item.titulo;
+      modalBody.innerHTML=renderContenido(item);
+      overlay.classList.add('show'); document.body.style.overflow='hidden'; $('#closeModal').focus();
+      iniciarInteraccion(item);
+    }
+    function renderContenido(item){
+      // Día 18: solo mensajes de amigos (sin fotos)
+      if(item.dia === 18){
+        const mensajes = JSON.parse(localStorage.getItem('dia18-mensajes') || '[]');
+        return `
+          ${item.fechaTexto?`<p class="small-note"><em>${escapar(item.fechaTexto)}</em></p>`:''}
+          ${(item.parrafos||[]).map(p=>`<p>${escapar(p)}</p>`).join('')}
+          <div class="message-list" id="msgList">
+            ${mensajes.length === 0 ? '<p class="small-note" style="text-align:center;color:var(--muted);padding:20px;">Aún no hay mensajes. ¡Sé el primero en escribir! 💕</p>' : mensajes.map((m,i)=>`<div class="message-card"><div class="msg-header"><div class="msg-avatar">${escapar(m.nombre||'A')[0].toUpperCase()}</div><div class="msg-meta"><div class="msg-name">${escapar(m.nombre||'Amig@')}</div><div class="msg-time">${new Date(m.fecha).toLocaleDateString('es',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})}</div></div></div><div class="msg-text">${escapar(m.texto)}</div></div>`).join('')}
+          </div>
+          <form class="message-form" id="msgForm">
+            <input type="text" id="msgNombre" placeholder="Tu nombre" maxlength="30" required style="border:1px solid var(--line);border-radius:11px;padding:11px;font:inherit">
+            <textarea id="msgTexto" placeholder="Escribe un mensaje bonito..." maxlength="500" required></textarea>
+            <div class="msg-actions"><button class="action" type="submit">Enviar mensaje ♡</button></div>
+          </form>
+        `;
+      }
+      // Día 10: carta + subir imágenes, videos y más (unificado con dedicatoria y lightbox)
+      if(item.dia === 10){
+        const media = JSON.parse(localStorage.getItem('dia10-media') || '[]');
+        const renderItem = (m, globalIdx) => {
+          const badge = m.tipo==='imagen' ? '🖼️' : m.tipo==='video' ? '🎬' : '📎';
+          const mediaHtml = m.tipo==='imagen' ? `<img src="${escapar(m.url)}" alt="${escapar(m.nombre||'Imagen')}" loading="lazy">` :
+                            m.tipo==='video' ? `<video src="${escapar(m.url)}" controls playsinline muted></video>` :
+                            `<div style="display:flex;align-items:center;justify-content:center;height:100%;padding:12px;text-align:center;color:var(--muted)">${escapar(m.nombre||'Archivo')}</div>`;
+          const dedicatoria = m.dedicatoria ? `<div class="media-dedication" data-idx="${globalIdx}" contenteditable="true" aria-label="Dedicatoria">${escapar(m.dedicatoria)}</div>` : '';
+          return `<div class="media-item" data-idx="${globalIdx}"><span class="media-type-badge ${m.tipo}">${m.tipo}</span>${mediaHtml}${dedicatoria}<button class="remove-btn" data-idx="${globalIdx}" aria-label="Eliminar">×</button></div>`;
+        };
+        return `
+          ${item.fechaTexto?`<p class="small-note"><em>${escapar(item.fechaTexto)}</em></p>`:''}
+          ${(item.parrafos||[]).map(p=>`<p>${escapar(p)}</p>`).join('')}
+          <hr style="margin:24px 0;border:none;border-top:1px solid var(--line)">
+          <h3 style="font:600 1.2rem 'Playfair Display',serif;color:var(--terracotta);margin:0 0 12px">🎁 Tus recuerdos</h3>
+          <p class="small-note" style="margin-bottom:12px">Haz clic en fotos o videos para verlos a pantalla completa. Escribe una dedicatoria haciendo clic en el texto debajo de cada archivo.</p>
+          <div class="media-grid" id="mediaGrid10">
+            ${media.length === 0 ? '' : media.map((m,i)=>renderItem(m,i)).join('')}
+          </div>
+          <div class="upload-zone" id="mediaDropZone10">
+            <p>Arrastra fotos, videos o archivos aquí<br>o haz clic para seleccionar</p>
+            <input type="file" id="mediaInput10" accept="image/*,video/*,.pdf,.doc,.docx,.txt,.zip" multiple>
+            <button class="upload-btn" type="button" onclick="document.getElementById('mediaInput10').click()">Seleccionar archivos ♡</button>
+          </div>
+        `;
+      }
+      switch(item.tipo){
+        case 'foto': return `<img class="photo" src="${escapar(item.imagen)}" alt="${escapar(item.titulo)}" loading="lazy" onerror="this.style.display='none';this.insertAdjacentHTML('afterend','<p class=\'small-note\'>Añade tu imagen en la ruta indicada en diasCalendario.</p>')"><p>${escapar(item.descripcion)}</p>${item.enlace?`<p><a href="${escapar(item.enlace)}" target="_blank" rel="noopener noreferrer">Abrir el lugar en el mapa ↗</a></p>`:''}`;
+        case 'media': return `${item.medio==='video'?`<video class="media-player" controls playsinline preload="metadata" src="${escapar(item.src)}">Tu navegador no admite video HTML5.</video>`:`<audio class="media-player" controls preload="metadata" src="${escapar(item.src)}">Tu navegador no admite audio HTML5.</audio>`}<p>${escapar(item.dedicatoria)}</p>${item.enlace?`<a class="action secondary" href="${escapar(item.enlace)}" target="_blank" rel="noopener noreferrer">Abrir enlace ♡</a>`:''}<p class="small-note">Si no carga, comprueba la ruta del archivo en el arreglo de configuración.</p>`;
+        case 'vale': {const canjeado=localStorage.getItem(`vale-${item.dia}`)==='true';return `<div class="ticket"><div class="modal-kicker">Un vale especial para ti</div><h3>${escapar(item.titulo)}</h3><p>${escapar(item.detalle)}</p><button class="action" id="redeemBtn" ${canjeado?'disabled':''}>${canjeado?'Vale canjeado ✓':'Canjear vale ♡'}</button><p class="small-note ${canjeado?'redeemed':''}" id="redeemMsg">${canjeado?'¡Este vale ya es tuyo!':'Se guardará como canjeado en este dispositivo.'}</p></div>`;}
+        case 'trivia': return `<p>${escapar(item.intro||'')}</p><form id="quizForm">${item.preguntas.map((pregunta,i)=>`<fieldset class="quiz-q"><legend><h3>${i+1}. ${escapar(pregunta.q)}</h3></legend>${pregunta.opciones.map((op,j)=>`<label><input type="radio" name="q${i}" value="${j}" required> ${escapar(op)}</label>`).join('')}</fieldset>`).join('')}<button class="action" type="submit">Ver resultado ♡</button></form><p class="quiz-result" id="quizResult" aria-live="polite"></p>`;
+        case 'raspa': return `<p>Desliza el dedo o el cursor sobre la tarjeta para descubrir tu sorpresa.</p><div class="scratch-wrap"><div class="scratch-message">${escapar(item.oculto)}</div><canvas id="scratchCanvas" aria-label="Raspa aquí para revelar el mensaje"></canvas></div><p class="small-note">¡Sigue raspando para descubrirlo todo! ✨</p>`;
+        case 'ruleta': return `<p>Gira la ruleta y deja que el azar elija nuestro próximo plan.</p><div class="wheel-box"><div class="pointer"></div><div class="wheel" id="wheel" aria-label="Ruleta de opciones"></div><button class="action" id="spinBtn">Girar la ruleta ♡</button><p class="wheel-result" id="wheelResult" aria-live="polite"></p><p class="small-note">Opciones: ${item.opciones.map(escapar).join(' · ')}</p></div>`;
+        case 'contador': return `<p>${escapar(item.dedicatoria||'')}</p><div class="countdown" id="countdown"><div class="time-unit"><strong data-time="days">—</strong><span>Días</span></div><div class="time-unit"><strong data-time="hours">—</strong><span>Horas</span></div><div class="time-unit"><strong data-time="minutes">—</strong><span>Minutos</span></div><div class="time-unit"><strong data-time="seconds">—</strong><span>Segundos</span></div></div><p class="small-note">Cuenta regresiva a tu cumpleaños ♡</p>`;
+        case 'planes': return `<p>${escapar(item.intro)}</p><form id="plansForm"><div class="form-field"><label for="dream">Un lugar que sueñas visitar</label><input id="dream" name="dream" required maxlength="120" placeholder="Por ejemplo, ver el mar al atardecer"></div><div class="form-field"><label for="plan">Un plan que quieres hacer conmigo</label><textarea id="plan" name="plan" maxlength="500" placeholder="Cuéntame tu idea..."></textarea></div><button class="action" type="submit">Guardar nuestros planes ♡</button></form><p class="small-note" id="plansSaved"></p>`;
+        case 'carta': default: return `${item.fechaTexto?`<p class="small-note"><em>${escapar(item.fechaTexto)}</em></p>`:''}${(item.parrafos||[]).map(p=>`<p>${escapar(p)}</p>`).join('')}`;
+      }
+    }
+    function iniciarInteraccion(item){
+      if(item.tipo==='vale') $('#redeemBtn')?.addEventListener('click',()=>{localStorage.setItem(`vale-${item.dia}`,'true');$('#redeemBtn').textContent='Vale canjeado ✓';$('#redeemBtn').disabled=true;$('#redeemMsg').textContent='¡Este vale ya es tuyo!';$('#redeemMsg').classList.add('redeemed');});
+      if(item.tipo==='trivia') $('#quizForm')?.addEventListener('submit',e=>{e.preventDefault();const datos=new FormData(e.currentTarget);const correctas=item.preguntas.reduce((n,p,i)=>n+(Number(datos.get(`q${i}`))===p.correcta?1:0),0);$('#quizResult').textContent=correctas===item.preguntas.length?item.final:`¡${correctas} de ${item.preguntas.length}! ${item.final}`;});
+      if(item.tipo==='raspa') prepararRaspa();
+      if(item.tipo==='ruleta') prepararRuleta(item);
+      if(item.tipo==='contador') prepararContador(item);
+      if(item.tipo==='planes') prepararPlanes();
+
+      // Día 30: sub-tabs y formularios
+      if(item.dia === 18) initDia18();
+      // Día 12: sub-tabs y subida de archivos
+      if(item.dia === 10) initDia10();
+    }
+
+    function initDia18(){
+      // Formulario mensajes (sin sub-tabs, solo mensajes)
+      $('#msgForm')?.addEventListener('submit',e=>{
+        e.preventDefault();
+        const nombre=$('#msgNombre').value.trim();
+        const texto=$('#msgTexto').value.trim();
+        if(!nombre||!texto) return;
+        const mensajes=JSON.parse(localStorage.getItem('dia18-mensajes')||'[]');
+        mensajes.unshift({nombre,texto,fecha:Date.now()});
+        localStorage.setItem('dia18-mensajes',JSON.stringify(mensajes));
+        $('#msgNombre').value='';$('#msgTexto').value='';
+        const html=mensajes.map((m,i)=>`<div class="message-card"><div class="msg-header"><div class="msg-avatar">${escapar(m.nombre||'A')[0].toUpperCase()}</div><div class="msg-meta"><div class="msg-name">${escapar(m.nombre||'Amig@')}</div><div class="msg-time">${new Date(m.fecha).toLocaleDateString('es',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})}</div></div></div><div class="msg-text">${escapar(m.texto)}</div></div>`).join('');
+        $('#msgList').innerHTML=html||'<p class="small-note" style="text-align:center;color:var(--muted);padding:20px;">Aún no hay mensajes. ¡Sé el primero en escribir! 💕</p>';
+        toast('Mensaje guardado ♡');
+      });
+    }
+
+    function initDia10(){
+      const grid=$('#mediaGrid10');
+      const dropZone=$('#mediaDropZone10');
+      const input=$('#mediaInput10');
+      const STORAGE_KEY='dia10-media';
+
+      // Lightbox elements
+      let lightbox=null, lbContent=null, lbImg=null, lbClose=null, lbPrev=null, lbNext=null, lbCaption=null;
+      let currentMedia=[], currentIndex=0;
+
+      function createLightbox(){
+        lightbox=document.createElement('div');
+        lightbox.className='lightbox';
+        lightbox.innerHTML=`
+          <div class="lightbox-content">
+            <button class="lightbox-close" aria-label="Cerrar">×</button>
+            <button class="lightbox-nav lightbox-prev" aria-label="Anterior">‹</button>
+            <button class="lightbox-nav lightbox-next" aria-label="Siguiente">›</button>
+          </div>
+          <div class="lightbox-caption"></div>
+        `;
+        document.body.appendChild(lightbox);
+        lbContent=lightbox.querySelector('.lightbox-content');
+        lbClose=lightbox.querySelector('.lightbox-close');
+        lbPrev=lightbox.querySelector('.lightbox-prev');
+        lbNext=lightbox.querySelector('.lightbox-next');
+        lbCaption=lightbox.querySelector('.lightbox-caption');
+        lbClose.addEventListener('click',closeLightbox);
+        lbPrev.addEventListener('click',()=>navigateLightbox(-1));
+        lbNext.addEventListener('click',()=>navigateLightbox(1));
+        lightbox.addEventListener('click',e=>{if(e.target===lightbox)closeLightbox();});
+        document.addEventListener('keydown',onLightboxKeydown);
+      }
+
+      function openLightbox(idx){
+        if(!lightbox) createLightbox();
+        currentMedia=JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]');
+        currentIndex=idx;
+        showLightboxItem();
+        lightbox.classList.add('show');
+        document.body.style.overflow='hidden';
+      }
+
+      function closeLightbox(){
+        lightbox.classList.remove('show');
+        document.body.style.overflow='';
+        lbContent.innerHTML='';
+      }
+
+      function navigateLightbox(dir){
+        currentIndex=(currentIndex+dir+currentMedia.length)%currentMedia.length;
+        showLightboxItem();
+      }
+
+      function onLightboxKeydown(e){
+        if(!lightbox.classList.contains('show')) return;
+        if(e.key==='Escape') closeLightbox();
+        else if(e.key==='ArrowLeft') navigateLightbox(-1);
+        else if(e.key==='ArrowRight') navigateLightbox(1);
+      }
+
+      function showLightboxItem(){
+        const m=currentMedia[currentIndex];
+        if(!m) return;
+        lbContent.innerHTML='';
+        lbCaption.textContent=m.dedicatoria||'';
+        if(m.tipo==='imagen'){
+          const img=document.createElement('img');
+          img.src=m.url;
+          img.alt=m.nombre||'Imagen';
+          lbContent.appendChild(img);
+        }else if(m.tipo==='video'){
+          const vid=document.createElement('video');
+          vid.src=m.url;
+          vid.controls=true;
+          vid.playsinline=true;
+          lbContent.appendChild(vid);
+        }else{
+          lbContent.innerHTML=`<div style="padding:40px;text-align:center;color:#fff;font-size:1.2rem">${escapar(m.nombre||'Archivo')}</div>`;
+        }
+      }
+
+      // Click en media-item para abrir lightbox (solo imagen/video)
+      grid.addEventListener('click',e=>{
+        const item=e.target.closest('.media-item');
+        if(!item) return;
+        if(e.target.classList.contains('remove-btn')) return;
+        if(e.target.classList.contains('media-dedication')) return;
+        const idx=parseInt(item.dataset.idx);
+        const media=JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]');
+        const m=media[idx];
+        if(m && (m.tipo==='imagen' || m.tipo==='video')){
+          openLightbox(idx);
+        }
+      });
+
+      // Edición de dedicatoria (contenteditable)
+      grid.addEventListener('blur',e=>{
+        if(e.target.classList.contains('media-dedication')){
+          const idx=parseInt(e.target.dataset.idx);
+          const media=JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]');
+          if(media[idx]){
+            media[idx].dedicatoria=e.target.textContent.trim();
+            localStorage.setItem(STORAGE_KEY,JSON.stringify(media));
+          }
+        }
+      }, true);
+
+      // Eliminar
+      grid.addEventListener('click',e=>{
+        if(e.target.classList.contains('remove-btn')){
+          const idx=parseInt(e.target.dataset.idx);
+          const media=JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]');
+          media.splice(idx,1);
+          localStorage.setItem(STORAGE_KEY,JSON.stringify(media));
+          renderGrid();
+          toast('Eliminado');
+        }
+      });
+
+      // Drop zone
+      ['dragenter','dragover'].forEach(ev=>dropZone.addEventListener(ev,e=>{e.preventDefault();dropZone.classList.add('dragover');}));
+      ['dragleave','drop'].forEach(ev=>dropZone.addEventListener(ev,e=>{e.preventDefault();dropZone.classList.remove('dragover');}));
+      dropZone.addEventListener('drop',e=>{const files=e.dataTransfer.files;if(files.length)procesarArchivos(files);});
+      input.addEventListener('change',e=>{if(e.target.files.length)procesarArchivos(e.target.files);});
+
+      function procesarArchivos(files){
+        const media=JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]');
+        Array.from(files).forEach(file=>{
+          let tipo;
+          if(file.type.startsWith('image/')) tipo='imagen';
+          else if(file.type.startsWith('video/')) tipo='video';
+          else tipo='otro';
+          const reader=new FileReader();
+          reader.onload=e=>{
+            media.unshift({tipo,url:e.target.result,nombre:file.name,fecha:Date.now()});
+            localStorage.setItem(STORAGE_KEY,JSON.stringify(media));
+            renderGrid();
+            toast(`${file.name} subido ♡`);
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      function renderGrid(){
+        const media=JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]');
+        if(media.length===0){
+          grid.innerHTML='';
+        }else{
+          grid.innerHTML=media.map((m,i)=>{
+            const badge = m.tipo==='imagen' ? '🖼️' : m.tipo==='video' ? '🎬' : '📎';
+            const mediaHtml = m.tipo==='imagen' ? `<img src="${escapar(m.url)}" alt="${escapar(m.nombre||'Imagen')}" loading="lazy">` :
+                              m.tipo==='video' ? `<video src="${escapar(m.url)}" controls playsinline muted></video>` :
+                              `<div style="display:flex;align-items:center;justify-content:center;height:100%;padding:12px;text-align:center;color:var(--muted)">${escapar(m.nombre||'Archivo')}</div>`;
+            const dedicatoria = m.dedicatoria ? `<div class="media-dedication" data-idx="${i}" contenteditable="true" aria-label="Dedicatoria">${escapar(m.dedicatoria)}</div>` : `<div class="media-dedication" data-idx="${i}" contenteditable="true" aria-label="Dedicatoria" style="opacity:0.5">(Añade una dedicatoria...)</div>`;
+            return `<div class="media-item" data-idx="${i}"><span class="media-type-badge ${m.tipo}">${m.tipo}</span>${mediaHtml}${dedicatoria}<button class="remove-btn" data-idx="${i}" aria-label="Eliminar">×</button></div>`;
+          }).join('');
+        }
+      }
+
+      renderGrid();
+    }
+    function prepararRaspa(){
+      const canvas=$('#scratchCanvas'),ctx=canvas.getContext('2d');const rect=canvas.getBoundingClientRect();const dpr=window.devicePixelRatio||1;canvas.width=rect.width*dpr;canvas.height=rect.height*dpr;ctx.scale(dpr,dpr);
+      ctx.fillStyle='#c99587';ctx.fillRect(0,0,rect.width,rect.height);ctx.fillStyle='#fff7f3';ctx.font='600 18px DM Sans, sans-serif';ctx.textAlign='center';ctx.fillText('♡  Raspa aquí  ♡',rect.width/2,rect.height/2+7);ctx.globalCompositeOperation='destination-out';let raspando=false;
+      function punto(e){const r=canvas.getBoundingClientRect();ctx.beginPath();ctx.arc(e.clientX-r.left,e.clientY-r.top,19,0,Math.PI*2);ctx.fill();}
+      canvas.addEventListener('pointerdown',e=>{raspando=true;canvas.setPointerCapture(e.pointerId);punto(e)});canvas.addEventListener('pointermove',e=>{if(raspando)punto(e)});canvas.addEventListener('pointerup',()=>raspando=false);canvas.addEventListener('pointercancel',()=>raspando=false);
+    }
+    function prepararRuleta(item){let grados=0,ocupada=false;$('#spinBtn').addEventListener('click',()=>{if(ocupada)return;ocupada=true;const idx=Math.floor(Math.random()*item.opciones.length);const sector=360/item.opciones.length;const extra=360*5+(360-(idx*sector+sector/2));grados+=extra;$('#wheel').style.transform=`rotate(${grados}deg)`;$('#wheelResult').textContent='La ruleta está decidiendo…';setTimeout(()=>{$('#wheelResult').textContent=`¡${item.opciones[idx]}!`;ocupada=false;},4100);});}
+    let timer;
+    function prepararContador(item){clearInterval(timer);const destino=new Date(item.objetivo).getTime();function tick(){if(!$('#countdown')){clearInterval(timer);return}let s=Math.max(0,Math.floor((destino-Date.now())/1000));const valores={days:Math.floor(s/86400),hours:Math.floor(s%86400/3600),minutes:Math.floor(s%3600/60),seconds:s%60};Object.entries(valores).forEach(([key,val])=>{const el=$(`[data-time="${key}"]`);if(el)el.textContent=String(val).padStart(2,'0')});}tick();timer=setInterval(tick,1000);}
+    function prepararPlanes(){const guardados=JSON.parse(localStorage.getItem('planes-futuros')||'{}');$('#dream').value=guardados.dream||'';$('#plan').value=guardados.plan||'';$('#plansSaved').textContent=guardados.saved?'Tus planes están guardados en este dispositivo ♡':'';$('#plansForm').addEventListener('submit',e=>{e.preventDefault();const fd=new FormData(e.currentTarget);localStorage.setItem('planes-futuros',JSON.stringify({dream:fd.get('dream'),plan:fd.get('plan'),saved:true}));$('#plansSaved').textContent='Guardado. ¡Ya tenemos planes bonitos por cumplir! ♡';});}
+    function cerrarModal(){overlay.classList.remove('show');document.body.style.overflow='';clearInterval(timer);}
+    $('#closeModal').addEventListener('click',cerrarModal);overlay.addEventListener('click',e=>{if(e.target===overlay)cerrarModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&overlay.classList.contains('show'))cerrarModal()});
+    let toastTimer;function toast(text){const el=$('#toast');el.textContent=text;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2600);}
+    obtenerFechaReal();
+  </script>
+</body>
+</html>
